@@ -1,8 +1,6 @@
 let input = document.getElementById("inputtask");
 let taskdiv = document.getElementById("tasks");
 let totaltask = document.getElementById("totaltasks");
-let totaltasks = 0;
-let completed = 0;
 
 function addtask() {
   const input = document.getElementById("inputtask");
@@ -12,7 +10,6 @@ function addtask() {
   const list = document.getElementById("tasks");
 
   const li = document.createElement("li");
-  ++totaltasks;
   li.className = "task";
 
   const checkbox = document.createElement("input");
