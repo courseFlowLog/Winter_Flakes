@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <script src="script.js" defer></script>
+        <style>
+            h1 {
+                text-align: center;
+            }
+            #cont {
+                display: flex;
+                width: 600px;
+                margin: auto;
+                flex-direction: column;
+                gap: 15px;
+            }
+            #mid {
+                display: flex;
+                gap: 10px;
+                justify-content: space-evenly;
+            }
+            label {
+                width: 250px;
+                height: 30px;
+                background-color: lightblue;
+                border-radius: 5px;
+                text-align: center;
+                padding: 25px;
+            }
+            input {
+                height: 30px;
+                text-align: center;
+            }
+            #tasks {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+            .task {
+                width: 500px;
+                display: flex;
+                align-items: center;
+                border-radius: 5px;
+                border: 1px solid black;
+            }
+            .check {
+                height: 30px;
+                margin-right: auto;
+                width: 40px;
+            }
+            .del {
+                background-color: white;
+                border: 1px solid red;
+                border-radius: 5px;
+                height: 30px;
+                width: 30px;
+                margin: 10px;
+                margin-left: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="cont">
+            <h1>To-Do List</h1>
+            <input type="text" id="inputtask" placeholder="Enter a task..." />
+            <button
+                style="
+                    height: 30px;
+                    border-radius: 5px;
+                    background-color: blueviolet;
+                    color: white;
+                "
+                onclick="addtask()"
+            >
+                + Add Task
+            </button>
+
+            <div id="mid">
+                <label id="totaltasks">Total Tasks:0</label>
+                <label id="completedtasks">Completed:0</label>
+            </div>
+            <ol id="tasks"></ol>
+        </div>
+    </body>
+</html>
